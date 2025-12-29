@@ -1,0 +1,51 @@
+.App {
+  min-height: 100vh;
+}
+
+.font-heading {
+  font-family: 'Manrope', sans-serif;
+}
+
+.font-sans {
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.animate-in {
+  animation: slideInUp 0.3s ease-out;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chat-message {
+  animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.risk-indicator {
+  transition: all 0.2s ease;
+}
+
+.risk-indicator:hover {
+  transform: scale(1.05);
+}

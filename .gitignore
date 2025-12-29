@@ -1,0 +1,39 @@
+cat > .gitignore << 'EOF'
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+frontend/build/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# MongoDB
+mongodb_data/
+EOF
+
+echo "✓ Root .gitignore created"

@@ -1,0 +1,21 @@
+┌─────────────────────────────────────────────────────────────┐
+│                    API Gateway (FastAPI)                     │
+├──────────────┬────────────────┬────────────────┬─────────────┤
+│ /debtors     │ /negotiate     │ /analytics     │ /webhooks   │
+├──────────────┼────────────────┼────────────────┼─────────────┤
+│ • JWT Auth   │ • WebSocket    │ • Aggregation  │ • Stripe    │
+│ • File Upload│ • Session Mgmt │ • Real-time    │ • Plaid     │
+│ • Validation │ • RL Training  │ • Dashboard    │ • Compliance│
+└──────────────┴────────────────┴────────────────┴─────────────┘
+                            │
+        ┌───────────────────┼───────────────────┐
+        ▼                   ▼                   ▼
+┌───────────────┐  ┌───────────────┐  ┌───────────────┐
+│   AI Agent    │  │  Predictive   │  │   Payments    │
+│   Service     │  │   Analytics   │  │   Service     │
+├───────────────┤  ├───────────────┤  ├───────────────┤
+│ • GPT-4/RAG   │  │ • Risk Model  │  │ • Schedule    │
+│ • RL Policy   │  │ • Capacity    │  │ • Links       │
+│ • Prompt Eng  │  │ • Projection  │  │ • Processing  │
+│ • Fine-tuning │  │ • Optimization│  │ • Reconciliation│
+└───────────────┘  └───────────────┘  └───────────────┘

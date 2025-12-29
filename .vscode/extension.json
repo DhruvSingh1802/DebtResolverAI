@@ -1,0 +1,14 @@
+
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "bradlc.vscode-tailwindcss",
+    "mongodb.mongodb-vscode",
+    "ms-vscode.makefile-tools",
+    "tomoki1207.pdf",
+    "GitHub.copilot"
+  ]
+}
